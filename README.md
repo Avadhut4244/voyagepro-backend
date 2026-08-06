@@ -196,7 +196,7 @@ This project was developed to:
 
 # 👨‍💻 Developer
 
-**Avadhut Dnyandeo Patil**
+**Avadhut Patil**
 
 Computer Engineering Undergraduate passionate about Java Backend Development, Full-Stack Engineering, Cloud Technologies, and building scalable software solutions.
 
