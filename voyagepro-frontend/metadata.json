@@ -1,0 +1,6 @@
+{
+  "name": "VoyagePro Travel Management",
+  "description": "Travel package management, customer booking system, and authentication portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
